@@ -25,7 +25,7 @@ The group focuses on:
 | 24-09-26 | 13:00 | Sarah                                    | Scientific machine learning and differentiable programming                   |                                                                                                                                                         |
 | 05-11-26 | 13:00 | Alexander Hadjiivanov                    | Fundamentals of neuromorphic computing - the AI perspective                  |                                                                                                                                                         |
 | 19-11-26 | 13:00 | Carsten Schnober                         | Open-Weight LLMs for Inference on Surf researchers                           |                                                                                                                                                         |
-| 17-12-26 | 13:00 | Ou Ku                                    | Love, hate and uncertain: two stories working with AI assistedInfrastructure |                                                                                                                                                         |
+| TBD | 13:00 | Ou Ku                                    | Love, hate and uncertain: two stories working with AI assisted researchers |                                                                                                                                                         |
 
 The recordings are stored on the Sharepoint page of the ML/AI SIG and are available internally.
 
